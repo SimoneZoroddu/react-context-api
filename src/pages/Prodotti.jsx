@@ -16,8 +16,12 @@ export default function Prodotti() {
 
     const [productArray, setProductArray] = useState([])
 
-    const arrayWithLessThan30 = productArray.filter(singleProduct => singleProduct.price <= 30)
-    //console.log(arrayWithLessThan30);
+    const [newar, setNewar] = useState([])
+
+    useEffect(() => {
+        const arrayWithLessThan = productArray.filter(singleProduct => singleProduct.price <= budgetMode)
+        setNewar(arrayWithLessThan)
+    }, [budgetMode])
 
 
     useEffect(() => {
@@ -41,7 +45,7 @@ export default function Prodotti() {
                         {
                             budgetMode
                                 ?
-                                arrayWithLessThan30.map(singleProduct => (
+                                newar.map(singleProduct => (
                                     <div className="col g-4 text-center" key={singleProduct.id}>
                                         <div className="card bg_confident border-0 h-100 position-relative text-white">
                                             <h5 className="card-title text_funny fs-2" style={{ height: "7rem" }} >{singleProduct.title}</h5>
