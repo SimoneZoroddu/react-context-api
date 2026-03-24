@@ -1,0 +1,46 @@
+@import url('bootstrap');
+/* font Divertente */
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+/* font per Belleza */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+/* font Neutro per Pagina */
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+
+* {
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+#bg_header, .bg_funny {
+    background-color: #fcee02;
+}
+
+.bg_main {
+    background-color: #ac3408;
+}
+
+#bg_footer, .bg_confident {
+    background-color: #e84f18;
+}
+
+.text_funny {
+    color: #fcee02;
+}
+
+.text_confident {
+    color: #e84f18;
+}
+
+.indie-flower-regular {
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
