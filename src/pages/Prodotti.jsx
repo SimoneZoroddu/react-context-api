@@ -4,14 +4,10 @@ import axios from "axios";
 
 
 import { useContext } from "react"
-import BudgetContext from "../contexts/BudgetContext"
+import { BudgetContext } from "../contexts/BudgetContext"
 
 
 const urlProduct = 'https://fakestoreapi.com/products'
-
-
-
-
 
 
 export default function Prodotti() {

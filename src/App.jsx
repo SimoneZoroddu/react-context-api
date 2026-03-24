@@ -1,5 +1,5 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
-import { useState } from 'react'
+
 
 
 import DefaultLayout from "./layout/DefaultLayout"
@@ -7,18 +7,16 @@ import HomePage from "./pages/HomePage"
 import Prodotti from "./pages/Prodotti"
 import ChiSiamo from "./pages/ChiSiamo"
 import SingleProduct from "./pages/SingleProduct"
-import BudgetContext from './contexts/BudgetContext'
+import {BudgetProvider} from './contexts/BudgetContext'
 
 
 function App() {
 
 
-  const [budgetMode, setBudgetMode] = useState(false)
-
 
   return (
     <>
-      <BudgetContext.Provider value={{budgetMode, setBudgetMode}} >
+      <BudgetProvider >
         <BrowserRouter>
           <Routes>
             <Route element={<DefaultLayout />} >
@@ -29,7 +27,7 @@ function App() {
             </Route>
           </Routes>
         </BrowserRouter>
-      </BudgetContext.Provider>
+      </BudgetProvider>
     </>
   )
 }
